@@ -7,7 +7,7 @@ If you have 5 minutes:
 
 If you have 15 minutes:
 - Follow event flow from an incoming message → guards → command execute → (optional) audit log.
-- Review `src/utils` for schedulers, link detection regex, and file-safe logging.
+- Review `puffyDiscordBot/utils` for schedulers, link detection regex, and file-safe logging.
 
 Notes:
 - Entry point is **intentionally guarded** to prevent execution in public.
