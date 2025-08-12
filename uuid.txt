@@ -1,0 +1,38 @@
+const gexpList = [];
+      async function checkGuildMembers() {
+        for (const guildName in guildIds) {
+          const guildId = guildIds[guildName];
+          const members = await getGuildMembers(guildId);
+
+          for (const member of members) {
+            const { uuid, expHistory } = member;
+
+            //get the gexp history of the user and only use todays which is the first in it
+              console.log(expHistory)
+              //get the first value in the dictionary expHistory
+              const gexp = expHistory[Object.keys(expHistory)[0]];
+
+
+              if (gexp > 5000) {
+                const online = await getPlayerOnlineStatus(uuid);
+
+                if (online) {
+                    const username = await getPlayerUsername(uuid);
+                    if (username !== "DENIED") { // Exclude players with "DENIED" usernames
+                        gexpList.push({ name: uuid, value: gexp });
+                        console.log(gexpList);
+                        console.log(uuid, gexp);
+                        // Save the uuid and the gexp to the file
+                        const logFilePath = path.join(__dirname, "../../logs/advancedgexp.log");
+                        const date = new Date();
+                        const log = `${date.toISOString()} - ${uuid} - ${gexp}`;
+                        fs.appendFile(logFilePath, log + "\n", function (err) {
+                            if (err) throw err;
+                        });
+                    }
+                }
+            }
+          }
+        }
+      }
+      await checkGuildMembers();

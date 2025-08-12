@@ -1,0 +1,39 @@
+H2GG RLA (Restricted Access License Agreement)
+Version 1.0
+
+This software and its associated codebase (hereafter referred to as "the Software") is licensed under the following terms:
+
+1. Ownership
+The Software is the exclusive intellectual property of H2GGdev (hereafter referred to as "the Owner"). All rights are reserved unless explicitly granted by the Owner.
+
+2. Usage Restrictions
+Unless you have obtained prior, explicit, and written permission from the Owner:
+
+You may not use the Software in any capacity, including but not limited to personal, educational, or commercial purposes.
+You may not copy, modify, reverse engineer, decompile, disassemble, or attempt to derive the source code of the Software in any form.
+You may not create derivative works, adaptations, or translations of the Software.
+You may not distribute, sell, lease, rent, lend, sublicense, or otherwise transfer the Software to any third party.
+You may not market, advertise, or promote the Software in any manner.
+You may not host, display, or publish the Software or any part of its code on any platform, repository, or medium, public or private.
+You may not use the Software as part of any other product, service, or project.
+You may not use the Software to develop or assist in developing competing software or services.
+You may not use any part of the Software to train machine learning models or artificial intelligence systems.
+You may not remove, alter, or obscure any proprietary notices, attributions, or disclaimers contained within the Software.
+3. Permission Requests
+Requests for permission to use the Software must be directed to the Owner. The Owner reserves the right to deny any request at their sole discretion.
+
+4. Liability Disclaimer
+The Software is provided "as is," without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, or non-infringement. In no event shall the Owner be liable for any claims, damages, or other liabilities arising from the use or inability to use the Software.
+
+5. Termination
+Any unauthorized use of the Software will result in the immediate termination of all rights granted under this license. The Owner reserves the right to take the following actions, at their sole discretion, in response to violations:
+
+Immediate Termination: All rights to use, access, or distribute the Software will be revoked without notice.
+Cease-and-Desist: The Owner may issue a cease-and-desist order to halt any further unauthorized use or distribution of the Software.
+Legal Remedies: The Owner reserves the right to pursue all available legal remedies, including but not limited to:
+Filing claims for damages, including punitive damages where applicable.
+Seeking injunctive relief to prevent further violations.
+Demanding the destruction or return of all copies of the Software.
+Notification to Platforms: The Owner may report violations to hosting platforms, repositories, or service providers to request removal of the Software or associated materials.
+Enforcement Costs: The violator will be liable for any costs, including legal fees and expenses, incurred by the Owner in enforcing the terms of this license.
+The Owner retains the right to determine what constitutes unauthorized use at their sole discretion and to take action without prior warning or notification.
