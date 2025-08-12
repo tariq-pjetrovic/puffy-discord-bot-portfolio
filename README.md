@@ -26,3 +26,7 @@ You can find the full terms and conditions governing the use, distribution, and 
 ---
 
 If you have any questions or would like to contribute, please open an issue or submit a pull request.
+
+## Documentation
+- [Architecture Overview](ARCHITECTURE.md)
+- [Reviewer Guide](REVIEWER_GUIDE.md)
